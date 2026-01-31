@@ -1,12 +1,3 @@
-# RPG Batle Game
-
-Siap 👍 ini aku bikinin **README.md** yang rapi, jelas, dan cocok buat **repo belajar Rust fundamental** (plus keliatan “niat” kalau dilihat orang lain).
-
-Kamu bisa **copas langsung** ke `Readme.md`.
-
----
-
-````md
 # 🦀 Rust Fundamental – RPG Battle Simulation
 
 Project ini adalah latihan **Rust fundamental** dengan studi kasus sederhana:  
